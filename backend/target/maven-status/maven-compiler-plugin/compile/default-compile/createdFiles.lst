@@ -1,0 +1,17 @@
+com/example/model/Task.class
+com/example/dto/AuthResponse.class
+com/example/dto/RegisterRequest.class
+com/example/service/TaskService.class
+com/example/repository/UserRepository.class
+com/example/repository/TaskRepository.class
+com/example/dto/LoginRequest.class
+com/example/model/User$Role.class
+com/example/controller/TaskController.class
+com/example/controller/AuthController.class
+com/example/model/UserActivity.class
+com/example/service/AuthService.class
+com/example/model/User.class
+com/example/config/SecurityConfig.class
+com/example/TaskTrackerApplication.class
+com/example/config/CorsConfig.class
+com/example/repository/UserActivityRepository.class
